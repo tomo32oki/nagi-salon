@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>凪サロン</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <div id="top"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="site-logo">
+      <img src="img/logo.png" alt="凪サロン">
+    </div>
+
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html#fv" class="nav-item">トップ</a></li>
+        <li><a href="index.html#about" class="nav-item">サロンについて</a></li>
+        <li><a href="index.html#menu" class="nav-item">メニュー</a></li>
+        <li><a href="index.html#skincare" class="nav-item">スキンケア</a></li>
+        <li><a href="index.html#reserve" class="nav-item nav-reserve">予約</a></li>
+      </ul>
+    </nav>
+
+    <div class="menu-toggle">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+
+    <h1 class="page-title">メニュー</h1>
+
+      <img src="./img/leaf.png" alt="" class="page-leaf">
+
+      <p class="page-lead">
+        初回は、安心して施術を受けていただくためにカウンセリングのお時間を大切にしています。
+      </p>
+      <p>
+         そのため、通常より＋30分ほどお時間を頂戴します。
+      </p>
+      
+  </div>
+</section>
+
+
+<!-- メニュー一覧 -->
+<section class="menu-section">
+  <div class="menu-inner">
+
+    <div class="menu-grid">
+      <button class="menu-card reveal reveal-delay-1" type="button" data-modal="modal-01">
+        <h3 class="menu-name">【毛穴リセット】60分</h3>
+        <p class="menu-desc">毛穴黒ずみ・角栓・ひらきが気になる方</p>
+        <img class="menu-img" src="./img/menu-01.png" alt="">
+      </button>
+
+      <button class="menu-card reveal reveal-delay-1" type="button" data-modal="modal-02">
+        <h3 class="menu-name">【艶肌美人】60分</h3>
+        <p class="menu-desc">産毛くすみ・乾燥が気になる方</p>
+        <img class="menu-img" src="./img/menu-02.png" alt="">
+      </button>
+
+      <button class="menu-card reveal reveal-delay-1" type="button" data-modal="modal-03">
+        <h3 class="menu-name">【極上艶肌美人】90分</h3>
+        <p class="menu-desc">一度で変化を感じたい方へ</p>
+        <img class="menu-img" src="./img/menu-03.png" alt="">
+      </button>
+
+      <button class="menu-card reveal reveal-delay-1" type="button" data-modal="modal-04">
+        <h3 class="menu-name">【韓国艶肌】90分</h3>
+        <p class="menu-desc">くすみ、疲れ肌などが気になる方</p>
+        <img class="menu-img" src="./img/menu-04.png" alt="">
+      </button>
+    </div>
+
+  </div>
+
+<!-- nagi modal -->
+<div class="nagi-modal" id="modal-01" aria-hidden="true">
+  <div class="nagi-modal__backdrop" data-close></div>
+
+  <div class="nagi-modal__panel" role="dialog" aria-modal="true">
+    <button class="nagi-modal__close" type="button" data-close aria-label="閉じる">×</button>
+
+    <h3 class="nagi-modal__title">
+      【毛穴リセット】<span>60分</span>
+    </h3>
+
+    <p class="nagi-modal__tags">
+      ・毛穴黒ずみ ・角栓 ・ひらき ・くすみ ・ざらつきが気になる方
+    </p>
+
+    <div class="nagi-modal__body">
+      <p class="nagi-modal__head">施術の流れ</p>
+      <p class="nagi-modal__text">
+        クレンジング／毛穴洗浄／集中美容液／<br>
+        毛穴引き締め生パック／小顔フェイシャル＆ヘッド
+      </p>
+
+      <div class="nagi-modal__price">
+        <div class="nagi-modal__price-main">
+          <strong>12,000円</strong><span>（税込）</span>
+        </div>
+
+        <div class="nagi-modal__price-sub is-first">
+          初回　<strong>9,900円</strong>
+        </div>
+      </div>
+
+      <p class="nagi-modal__note">
+        ※デコルテマッサージも追加できます（+2,200円）
+      </p>
+    </div>
+
+    <div class="nagi-modal__foot">
+      <a href="index.html#reserve" class="nagi-modal__cta">予約</a>
+    </div>
+  </div>
+</div>
+
+<div class="nagi-modal" id="modal-02" aria-hidden="true">
+  <div class="nagi-modal__backdrop" data-close></div>
+
+  <div class="nagi-modal__panel" role="dialog" aria-modal="true">
+    <button class="nagi-modal__close" type="button" data-close aria-label="閉じる">×</button>
+
+    <h3 class="nagi-modal__title">【艶肌美人】<span>60分</span></h3>
+
+    <p class="nagi-modal__tags">
+      ・乾燥 ・くすみ ・ハリ不足が気になる方
+    </p>
+
+    <div class="nagi-modal__body">
+      <p class="nagi-modal__head">施術の流れ</p>
+      <p class="nagi-modal__text">
+        クレンジング／整肌／美容液ケア／<br>
+        生パック／仕上げ
+      </p>
+
+      <div class="nagi-modal__price">
+        <div class="nagi-modal__price-main">
+          <strong>12,000円</strong><span>（税込）</span>
+        </div>
+
+        <div class="nagi-modal__price-sub is-first">
+          初回　<strong>9,900円</strong>
+        </div>
+      </div>
+
+      <p class="nagi-modal__note">
+        ※初回はカウンセリングのため＋30分ほどお時間をいただきます
+      </p>
+    </div>
+
+    <div class="nagi-modal__foot">
+      <a href="index.html#reserve" class="nagi-modal__cta">予約</a>
+    </div>
+  </div>
+</div>
+
+<div class="nagi-modal" id="modal-03" aria-hidden="true">
+  <div class="nagi-modal__backdrop" data-close></div>
+
+  <div class="nagi-modal__panel" role="dialog" aria-modal="true">
+    <button class="nagi-modal__close" type="button" data-close aria-label="閉じる">×</button>
+
+    <h3 class="nagi-modal__title">【極上艶肌美人】<span>90分</span></h3>
+
+    <p class="nagi-modal__tags">
+      ・ゆらぎ ・疲れ ・しっかり集中ケアしたい方
+    </p>
+
+    <div class="nagi-modal__body">
+      <p class="nagi-modal__head">施術の流れ</p>
+      <p class="nagi-modal__text">
+        クレンジング／毛穴・整肌ケア／集中美容液／<br>
+        生パック／首・肩・デコルテ／仕上げ
+      </p>
+
+      <div class="nagi-modal__price">
+        <div class="nagi-modal__price-main">
+          <strong>16,000円</strong><span>（税込）</span>
+        </div>
+
+        <div class="nagi-modal__price-sub is-first">
+          初回　<strong>13,900円</strong>
+        </div>
+      </div>
+
+      <p class="nagi-modal__note">
+        ※初回はカウンセリングのため＋30分ほどお時間をいただきます
+      </p>
+    </div>
+
+    <div class="nagi-modal__foot">
+      <a href="index.html#reserve" class="nagi-modal__cta">予約</a>
+    </div>
+  </div>
+</div>
+
+<div class="nagi-modal" id="modal-04" aria-hidden="true">
+  <div class="nagi-modal__backdrop" data-close></div>
+
+  <div class="nagi-modal__panel" role="dialog" aria-modal="true">
+    <button class="nagi-modal__close" type="button" data-close aria-label="閉じる">×</button>
+
+    <h3 class="nagi-modal__title">【韓国艶肌】<span>90分</span></h3>
+
+    <p class="nagi-modal__tags">
+      ・透明感 ・ツヤ ・大切な予定の前に整えたい方
+    </p>
+
+    <div class="nagi-modal__body">
+      <p class="nagi-modal__head">施術の流れ</p>
+      <p class="nagi-modal__text">
+        クレンジング／整肌／美容液ケア／<br>
+        生パック／ツヤ仕上げ
+      </p>
+
+      <div class="nagi-modal__price">
+        <div class="nagi-modal__price-main">
+          <strong>16,000円</strong><span>（税込）</span>
+        </div>
+
+        <div class="nagi-modal__price-sub is-first">
+          初回　<strong>13,900円</strong>
+        </div>
+      </div>
+
+      <p class="nagi-modal__note">
+        ※初回はカウンセリングのため＋30分ほどお時間をいただきます
+      </p>
+    </div>
+
+    <div class="nagi-modal__foot">
+      <a href="index.html#reserve" class="nagi-modal__cta">予約</a>
+    </div>
+  </div>
+</div>
+
+</section>
+
+<section class="skincare" id="skincare">
+  <div class="skincare-inner">
+
+    <h2 class="skincare-title">スキンケア</h2>
+
+    <div class="skincare-leadbox">
+      <p>
+        当サロンではミューフルを使用しています。<br><br>
+        自然の原料だけでつくられ、肌にも地球にもやさしいスキンケア。<br>
+        くすみ・乾燥・ざらつきなどの肌悩みを整え、<br>
+        触れるたびになめらかで透明感のある素肌へ導きます。<br><br>
+        ご自宅でも同じケアを続けたい方のために、<br>
+        ミューフル製品のご案内も可能です。
+      </p>
+    </div>
+
+    <img src="./img/leaf.png" alt="" class="skincare-leaf">
+
+    <!-- item 1 -->
+    <div class="skincare-item">
+      <div class="skincare-text reveal">
+        <h3>プレミアムナチュレクレンジング</h3>
+        <p>
+          やさしく洗い上げ、<br>
+          スキンケアの土台を整える。<br>
+          やさしい洗浄力でメイクや皮脂汚れに素早くなじみ、<br>
+          うるおいを守りながらしっかり洗い流します。<br>
+          マツエクにも安心のオイルフリー
+        </p>
+      </div>
+
+      <div class="skincare-img reveal">
+        <img src="./img/skincare-cleansing.png" alt="プレミアムナチュレクレンジング">
+      </div>
+    </div>
+
+    <!-- 2つ目：画像左 / テキスト右 -->
+<div class="skincare-item is-reverse">
+  <div class="skincare-text reveal">
+    <h3>プレミアムナチュレローション</h3>
+    <p>
+      肌をみずみずしく整え、<br>
+      ふっくら、柔らかに。<br>
+      乾燥によるくすみを防ぎ、透明感のある肌へ。<br>
+      保湿成分が肌を滑らかにしてキメを整えます。
+    </p>
+  </div>
+
+  <div class="skincare-img reveal">
+    <img src="./img/skincare-lotion.png" alt="">
+  </div>
+</div>
+
+<!-- 3：パック（テキスト左／画像右） -->
+<div class="skincare-item">
+      <div class="skincare-text reveal">
+        <h3>プレミアムナチュレパック</h3>
+        <p>
+          肌の補修を助けて、もっちり艶やかに。<br>
+          コラーゲン豊富なジェルで肌の補修を助け、<br>
+          健やかで透明感のあるなめらかな肌へ導きます。
+        </p>
+      </div>
+      <div class="skincare-img reveal">
+        <img src="./img/skincare-pack.png" alt="プレミアムナチュレパック">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <!-- ロゴ＋キャッチ -->
+    <div class="footer-brand">
+      <img src="./img/logo.png" alt="凪サロン ロゴ" class="footer-logo">
+      <p class="footer-catch">
+        誰にも会わずに、<br>
+        美肌だけに集中する時間
+      </p>
+    </div>
+
+    <!-- ナビ -->
+    <nav class="footer-nav">
+      <a href="index.html#about">サロンについて</a>
+      <a href="index.html#menu">メニュー</a>
+      <a href="index.html#skincare">スキンケア</a>
+      <a href="index.html#qa">Q&A</a>
+      <a href="index.html#reserve">ご予約</a>
+    </nav>
+
+    <!-- 安心ポイント -->
+    <div class="footer-note">
+      <p>
+        完全予約制・女性専用<br>
+        完全貸切プライベートサロン<br>
+        子ども連れ歓迎（要相談）
+      </p>
+    </div>
+
+    <!-- コピーライト -->
+    <p class="footer-copy">© Nagi Salon</p>
+
+  </div>
+</footer>
+<div class="cursor"></div>
+<script src="./js/main.js" defer></script>
+</body>
+</html>
